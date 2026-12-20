@@ -18,6 +18,7 @@ MedCompare provides a user-friendly platform where users can:
 - View hospital and laboratory details, ratings, and test-related information.
 - Access the platform through a responsive web interface.
 
+
 ## ✅ Features Implemented
 
 ### 1. Frontend Development
@@ -167,3 +168,9 @@ Base URL: `http://localhost:5000/api`
 |---|---|---|
 | GET | `/health` | Check backend status |
 | GET | `/
+## 🌱 Database Seeding
+
+From the backend folder, run your seed script to populate initial medicines, pharmacies, hospitals, and lab test data:
+
+```bash
+npm run seed
