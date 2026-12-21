@@ -15,7 +15,7 @@ window.ALL_MEDICINES = [
     mrp: 23.50,
     requiresRx: false,
     avgRating: 4.6,
-    totalReviews: 2840,
+    totalReviews: 2940,
     description: 'Relieves mild to moderate pain including headache, body ache, toothache, and effectively brings down fever.',
     prices: [
       { storeId: 'pe', storeName: 'PharmEasy', logoText: 'PE', bgColor: '#e6f9f7', textColor: '#00b5a3', price: 14.60, mrp: 23.50, stock: 'in', isBest: true, delivery: { mainLabel: 'Today by 8 PM', subLabel: 'Express Delivery', pill: '⚡ Express', speed: 'express' } },
@@ -55,7 +55,7 @@ window.ALL_MEDICINES = [
     genericName: 'Paracetamol with Optizorb',
     icon: '💊',
     type: 'Analgesic / Antipyretic',
-    packSize: 'Strip of 20',
+    packSize: 'Strip of 30',
     mrp: 30.50,
     requiresRx: false,
     avgRating: 4.7,
@@ -403,25 +403,7 @@ window.ALL_MEDICINES = [
       { storeId: 'nm', storeName: 'Netmeds', logoText: 'NM', bgColor: '#eceeff', textColor: '#4254af', price: 168.00, mrp: 199.00, stock: 'in', isBest: false, delivery: { mainLabel: '2 Days', subLabel: 'Standard', pill: '📦 Std', speed: 'standard' } }
     ]
   },
-  {
-    id: 'med-razo20',
-    name: 'Razo 20mg Tablet',
-    slug: 'razo-20mg',
-    genericName: 'Rabeprazole Sodium 20mg',
-    icon: '💊',
-    type: 'Antacid / PPI',
-    packSize: 'Strip of 15',
-    mrp: 140.00,
-    requiresRx: true,
-    avgRating: 4.6,
-    totalReviews: 2410,
-    description: 'Rapid-onset acid blocker for immediate daytime and nighttime relief from stomach burning, gas, and reflux.',
-    prices: [
-      { storeId: '1mg', storeName: '1mg', logoText: '1mg', bgColor: '#fdeaea', textColor: '#e8393c', price: 105.00, mrp: 140.00, stock: 'in', isBest: true, delivery: { mainLabel: 'Tomorrow', subLabel: 'by 10 AM', pill: '🚀 Fast', speed: 'fast' } },
-      { storeId: 'pe', storeName: 'PharmEasy', logoText: 'PE', bgColor: '#e6f9f7', textColor: '#00b5a3', price: 108.50, mrp: 140.00, stock: 'in', isBest: false, delivery: { mainLabel: 'Tomorrow', subLabel: 'by 11 AM', pill: '🚀 Fast', speed: 'fast' } },
-      { storeId: 'ap', storeName: 'Apollo Pharmacy', logoText: 'AP', bgColor: '#e5f1fb', textColor: '#0061a4', price: 115.00, mrp: 140.00, stock: 'in', isBest: false, delivery: { mainLabel: 'Tomorrow', subLabel: 'by 2 PM', pill: '📦 Std', speed: 'standard' } }
-    ]
-  },
+  
   {
     id: 'med-gelusil',
     name: 'Gelusil Antacid Syrup (200ml)',
